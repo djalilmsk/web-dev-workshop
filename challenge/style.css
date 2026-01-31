@@ -1,0 +1,102 @@
+/*
+  ========================================
+  CSS CHALLENGE: Style Sheet
+  ========================================
+  
+  This CSS file has several bugs that prevent styles from applying correctly.
+  
+  HINTS:
+  - Check if class names match exactly with the HTML
+  - Check if IDs match exactly with the HTML
+  - Look for typos in selectors
+  - Some selectors might be targeting elements that don't exist
+  
+  ========================================
+*/
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  color: #1a365d;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.cards-container {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.product-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 1.4rem;
+  color: #2d3748;
+  margin-bottom: 12px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #718096;
+  margin-bottom: 16px;
+}
+
+.card-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+#shopBtn {
+  color: white;
+  border: none;
+  padding: 0px 0px;
+  transition: background-calor 0.3s ease;
+}
+
+#shopBtn:hover {
+  background-color: #2c5282;
+}
+
+.hero-section .subtitle {
+  font-style: italic;
+  color: #667788;
+}
